@@ -1,0 +1,77 @@
+[
+    {
+        "name": "Manipal Hospital",
+        "city": "Bengaluru",
+        "rating": 4.8,
+        "distance": "2.1 km",
+        "address": "HAL Airport Road, Bengaluru",
+        "phone": "+91 80 2502 4444",
+        "maps": "https://www.google.com/maps/search/Manipal+Hospital+Bengaluru",
+
+        "gynecologist": true,
+        "nicu": true,
+        "ambulance": true,
+        "washroom": true,
+        "wheelchair": true,
+        "parking": true,
+        "pharmacy": true,
+        "crowd": "Medium"
+    },
+
+    {
+        "name": "Apollo Hospital",
+        "city": "Bengaluru",
+        "rating": 4.7,
+        "distance": "3.5 km",
+        "address": "Bannerghatta Road, Bengaluru",
+        "phone": "+91 80 2630 4050",
+        "maps": "https://www.google.com/maps/search/Apollo+Hospital+Bannerghatta",
+
+        "gynecologist": true,
+        "nicu": true,
+        "ambulance": true,
+        "washroom": true,
+        "wheelchair": true,
+        "parking": true,
+        "pharmacy": true,
+        "crowd": "High"
+    },
+
+    {
+        "name": "Aster CMI Hospital",
+        "city": "Bengaluru",
+        "rating": 4.6,
+        "distance": "5.2 km",
+        "address": "Hebbal, Bengaluru",
+        "phone": "+91 80 4342 0100",
+        "maps": "https://www.google.com/maps/search/Aster+CMI+Hospital",
+
+        "gynecologist": true,
+        "nicu": true,
+        "ambulance": true,
+        "washroom": true,
+        "wheelchair": true,
+        "parking": true,
+        "pharmacy": true,
+        "crowd": "Low"
+    },
+
+    {
+        "name": "Narayana Health",
+        "city": "Bengaluru",
+        "rating": 4.5,
+        "distance": "6 km",
+        "address": "Bommasandra, Bengaluru",
+        "phone": "+91 80 7122 2222",
+        "maps": "https://www.google.com/maps/search/Narayana+Health+Bommasandra",
+
+        "gynecologist": true,
+        "nicu": true,
+        "ambulance": true,
+        "washroom": true,
+        "wheelchair": true,
+        "parking": true,
+        "pharmacy": true,
+        "crowd": "Medium"
+    }
+]
